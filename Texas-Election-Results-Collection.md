@@ -4,3 +4,4 @@ After an election, we usually wait 7-10 weeks before requesting original files s
 
 Any original source files are placed in a year-specific folder in this repository. Our practice is not to change the name of the file unless what is sent to us has no identifying information. In those cases, our convention is to name the file using the following template: `County TX Year Election.extension` - an example would be `Hudspeth TX 2016 general.pdf`.
 
+Here are instructions on how to request election results from Texas counties.
